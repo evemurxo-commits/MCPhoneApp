@@ -1,0 +1,14 @@
+{
+  "screen_id": "notes",
+  "title": "Notes",
+  "subtitle": "Saved notes",
+  "body": [
+    "Note 1: Buy milk.",
+    "Note 2: Do not trust blocked numbers.",
+    "Note 3: This note was not written by you."
+  ],
+  "buttons": [
+    {"label": "Open Note 3", "next_screen": "notes_three"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

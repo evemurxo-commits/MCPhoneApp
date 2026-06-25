@@ -1,0 +1,15 @@
+{
+  "screen_id": "mc_app",
+  "title": "MC App",
+  "subtitle": "Chapter One",
+  "body": [
+    "The screen flickers awake.",
+    "A notification waits at the top of the app.",
+    "Something has started, and it clearly wants your attention."
+  ],
+  "buttons": [
+    {"label": "Open Notification", "next_screen": "mc_notification"},
+    {"label": "Check Status", "next_screen": "mc_status"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "screen_id": "gallery_delete",
+  "title": "Gallery",
+  "subtitle": "Delete failed",
+  "body": [
+    "The file cannot be deleted.",
+    "It has moved to Notes."
+  ],
+  "buttons": [
+    {"label": "Open Notes", "next_screen": "notes"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

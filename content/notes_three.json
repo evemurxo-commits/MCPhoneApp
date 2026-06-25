@@ -1,0 +1,13 @@
+{
+  "screen_id": "notes_three",
+  "title": "Notes",
+  "subtitle": "Note 3",
+  "body": [
+    "Stop showing them the phone.",
+    "Every screen leaves a trace."
+  ],
+  "buttons": [
+    {"label": "Back", "next_screen": "notes"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

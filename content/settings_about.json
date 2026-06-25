@@ -1,0 +1,15 @@
+{
+  "screen_id": "settings_about",
+  "title": "Settings",
+  "subtitle": "About Phone",
+  "body": [
+    "Model: MC Phone",
+    "OS: MCPhoneApp GitHub Sync",
+    "Owner: {username}",
+    "Warning: All roleplay interactions are visible in chat."
+  ],
+  "buttons": [
+    {"label": "Back", "next_screen": "settings"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

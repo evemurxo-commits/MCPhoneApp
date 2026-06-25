@@ -1,0 +1,13 @@
+{
+  "screen_id": "mc_wait",
+  "title": "MC App",
+  "subtitle": "Waiting",
+  "body": [
+    "The phone vibrates once.",
+    "A new message appears somewhere else on the device."
+  ],
+  "buttons": [
+    {"label": "Open Messages", "next_screen": "messages"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

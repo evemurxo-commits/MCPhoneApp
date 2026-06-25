@@ -1,0 +1,14 @@
+{
+  "screen_id": "gallery_corrupt",
+  "title": "Gallery",
+  "subtitle": "do_not_open.png",
+  "body": [
+    "The file cannot be displayed.",
+    "Text appears over the broken preview:",
+    "I can see you through this side too."
+  ],
+  "buttons": [
+    {"label": "Delete", "next_screen": "gallery_delete"},
+    {"label": "Back", "next_screen": "gallery"}
+  ]
+}

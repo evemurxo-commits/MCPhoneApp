@@ -1,0 +1,14 @@
+{
+  "screen_id": "camera_photo",
+  "title": "Camera",
+  "subtitle": "Photo failed",
+  "body": [
+    "The shutter clicks.",
+    "No image saves.",
+    "Gallery storage reports one new corrupted file."
+  ],
+  "buttons": [
+    {"label": "Open Gallery", "next_screen": "gallery"},
+    {"label": "Back", "next_screen": "camera"}
+  ]
+}

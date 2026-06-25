@@ -1,0 +1,15 @@
+{
+  "screen_id": "settings",
+  "title": "Settings",
+  "subtitle": "Device settings",
+  "body": [
+    "Theme: Dark",
+    "Privacy: Public RP mode",
+    "Message visibility: Server channel",
+    "GitHub content sync: Enabled"
+  ],
+  "buttons": [
+    {"label": "About Phone", "next_screen": "settings_about"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

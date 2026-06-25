@@ -1,0 +1,12 @@
+{
+  "screen_id": "messages",
+  "title": "Messages",
+  "subtitle": "Public RP SMS",
+  "body": [
+    "Use /sms recipient:@member message:your message to send a public in-character SMS.",
+    "Messages are not private DMs. Everyone in the Discord channel can see them."
+  ],
+  "buttons": [
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

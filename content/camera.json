@@ -1,0 +1,13 @@
+{
+  "screen_id": "camera",
+  "title": "Camera",
+  "subtitle": "Camera unavailable",
+  "body": [
+    "The camera opens to a black screen.",
+    "A faint reflection moves where your face should be."
+  ],
+  "buttons": [
+    {"label": "Take Photo", "next_screen": "camera_photo"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "screen_id": "gallery",
+  "title": "Gallery",
+  "subtitle": "Recent images",
+  "body": [
+    "No normal photos found.",
+    "1 corrupted image detected.",
+    "Filename: do_not_open.png"
+  ],
+  "buttons": [
+    {"label": "Open Corrupted Image", "next_screen": "gallery_corrupt"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

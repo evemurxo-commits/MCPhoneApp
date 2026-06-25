@@ -1,0 +1,14 @@
+{
+  "screen_id": "mc_reply",
+  "title": "MC App",
+  "subtitle": "Reply Sent",
+  "body": [
+    "The message sends instantly.",
+    "Three dots appear.",
+    "Then vanish."
+  ],
+  "buttons": [
+    {"label": "Wait", "next_screen": "mc_wait"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

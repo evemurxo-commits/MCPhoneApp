@@ -1,0 +1,15 @@
+{
+  "screen_id": "mc_notification",
+  "title": "MC App",
+  "subtitle": "Incoming Alert",
+  "body": [
+    "UNKNOWN SENDER:",
+    "You were not meant to see this yet.",
+    "Do not answer any calls from blocked numbers."
+  ],
+  "buttons": [
+    {"label": "Reply", "next_screen": "mc_reply"},
+    {"label": "Ignore", "next_screen": "mc_ignore"},
+    {"label": "Back", "next_screen": "mc_app"}
+  ]
+}

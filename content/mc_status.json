@@ -1,0 +1,14 @@
+{
+  "screen_id": "mc_status",
+  "title": "MC App",
+  "subtitle": "Status",
+  "body": [
+    "Connection: unstable",
+    "Location: unavailable",
+    "Signal source: unknown",
+    "User state: being watched"
+  ],
+  "buttons": [
+    {"label": "Back", "next_screen": "mc_app"}
+  ]
+}

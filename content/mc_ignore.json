@@ -1,0 +1,14 @@
+{
+  "screen_id": "mc_ignore",
+  "title": "MC App",
+  "subtitle": "Ignored",
+  "body": [
+    "You close the notification.",
+    "A second notification appears immediately:",
+    "That was not a choice."
+  ],
+  "buttons": [
+    {"label": "Open It", "next_screen": "mc_notification"},
+    {"label": "Back to Phone", "next_screen": "home"}
+  ]
+}

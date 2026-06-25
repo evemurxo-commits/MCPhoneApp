@@ -1,0 +1,15 @@
+{
+  "screen_id": "home",
+  "title": "{username}'s phone",
+  "subtitle": "",
+  "body": [],
+  "apps": [
+    {"id": "mc_app", "label": "MC App", "emoji": "🎮"},
+    {"id": "messages", "label": "Messages", "emoji": "💬"},
+    {"id": "camera", "label": "Camera", "emoji": "📷"},
+    {"id": "gallery", "label": "Gallery", "emoji": "🖼️"},
+    {"id": "notes", "label": "Notes", "emoji": "📝"},
+    {"id": "settings", "label": "Settings", "emoji": "⚙️"}
+  ],
+  "buttons": []
+}
